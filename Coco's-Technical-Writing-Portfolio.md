@@ -3,4 +3,5 @@
 Here is my documentation.
 
 
-| col1 | col2 | co3 |
+|column1|column2|column3|column4|
+---|---|---|---
